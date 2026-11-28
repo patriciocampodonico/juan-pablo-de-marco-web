@@ -107,7 +107,10 @@ header.solid .brand .mark{color:#100e4f}
 @keyframes fill{to{transform:scaleX(1)}}
 
 /* cinta de logos */
-.marquee{background:var(--night);padding:30px 0;overflow:hidden;border-top:1px solid #1b2030}
+.marquee{background:var(--night);padding:30px 0;overflow:hidden;display:flex;align-items:center;border-top:1px solid #1b2030}
+.mq-lab{flex:none;padding:6px 32px 6px max(24px,calc((100vw - var(--wrap))/2 + 24px));border-right:1px solid #2a3042;font:700 .74rem var(--head);letter-spacing:.16em;text-transform:uppercase;color:#9fb6ff;white-space:nowrap}
+.mq-view{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 60px);mask-image:linear-gradient(90deg,transparent 0,#000 60px)}
+@media (max-width:760px){.marquee{flex-direction:column;gap:18px;padding:24px 0}.mq-lab{padding:0;border:0}.mq-view{width:100%;-webkit-mask-image:none;mask-image:none}}
 .track{display:flex;gap:72px;width:max-content;align-items:center;animation:scroll 38s linear infinite}
 .track img{height:26px;width:auto;filter:brightness(0) invert(1);opacity:.7;transition:opacity .2s}
 .track img:hover{opacity:1}
@@ -373,6 +376,8 @@ footer.site .wrap{display:flex;justify-content:space-between;align-items:center;
 </section>
 
 <div class="marquee" aria-label="Marcas y medios con los que trabajé">
+  <span class="mq-lab">Trabajé con</span>
+  <div class="mq-view">
   <div class="track" id="track">
     <img src="img/logos/elobservador.svg" alt="El Observador">
     <img src="img/Samsung_Logo-2048x680.png" alt="Samsung" class="s">
@@ -386,6 +391,7 @@ footer.site .wrap{display:flex;justify-content:space-between;align-items:center;
     <img src="img/logos/vistage.svg" alt="Vistage">
     <img src="img/logos/sabre.png" alt="Sabre">
     <img src="img/BSG_Logo.png" alt="Blockchain Summit Global" class="l">
+  </div>
   </div>
 </div>
 
