@@ -313,6 +313,8 @@ footer.site .wrap{display:flex;justify-content:space-between;align-items:center;
 .tl-steps b{font:700 clamp(2rem,4vw,3.2rem)/1 var(--head);letter-spacing:-.03em}
 .tl-steps span.d{color:var(--muted);font-size:.95rem;margin-left:auto;text-align:right;max-width:22ch}
 @media (min-width:761px){.tl-steps{border-top:0;display:grid;gap:14px}.tl-steps li{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 30px;align-items:center;box-shadow:0 10px 30px -18px rgba(11,14,20,.25)}}
+.tl-cta-m{display:none}
+@media (max-width:760px){.tl-cta-d{display:none}.tl-cta-m{display:block}}
 .tl-with{margin-top:26px;color:var(--muted);font-size:.95rem}
 .tl-with b{color:var(--ink);font-weight:600}
 .s60{background:var(--soft);padding:0;overflow:hidden}
@@ -461,14 +463,14 @@ footer.site .wrap{display:flex;justify-content:space-between;align-items:center;
       <h2 class="rv d1">Charlas y talleres para empresas.</h2>
       <p class="lead rv d2">Talleres prácticos de IA a medida de cada equipo, para usarla en el trabajo desde el día siguiente.</p>
       <p class="tl-with rv d2">Trabajé con <b>Salus, Berkes, Pinturas Renner, DAVINCI y Sabre</b>.</p>
-      <p class="rv d3" style="margin-top:26px"><a class="btn" href="#contacto" data-servicio="Formación en IA">Pedí una propuesta <span class="arr">→</span></a></p>
+      <p class="rv d3 tl-cta-d" style="margin-top:26px"><a class="btn" href="#contacto" data-servicio="Formación en IA">Pedí una propuesta <span class="arr">→</span></a></p>
     </div>
     <ol class="tl-steps rv d1">
       <li><span class="k">01</span><b>Hablar</b><span class="d">pedirle bien las cosas a la IA</span></li>
       <li><span class="k">02</span><b>Personalizar</b><span class="d">adaptarla a cada empresa y persona</span></li>
       <li><span class="k">03</span><b>Delegar</b><span class="d">pasarle tareas reales y ganar tiempo</span></li>
     </ol>
-  </div>
+      <p class="tl-cta-m" style="margin-top:0"><a class="btn" href="#contacto" data-servicio="Formación en IA">Pedí una propuesta <span class="arr">→</span></a></p>  </div>
 </section>
 
 <!-- CURSOS +60 -->
